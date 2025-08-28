@@ -72,7 +72,7 @@ const Projects = () => {
       technologies: ['React', 'TypeScript', 'Tailwind CSS'],
       image:
         'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop',
-      github: 'https://github.com/Gauri-9/port.git',
+      github: 'https://github.com/Gauri-9/Website_Portfolio.git',
       live: '#',
       featured: false,
     },
